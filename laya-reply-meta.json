@@ -1,0 +1,16 @@
+{
+  "temperature": {
+    "sst2": 2.10403695458617,
+    "agnews": 1.837876768724925,
+    "reply": 1.6494031060785
+  },
+  "cal_acc": {
+    "sst2": 0.9,
+    "agnews": 0.9366666666666666,
+    "reply": 0.708
+  },
+  "threshold": {
+    "reply": 0.20682217180728912
+  },
+  "gate_note": "v1 did not pass one gate item, measured on a small private test set. Kept as a cautious filter, not a reliable detector. Threshold from the Enron calibration split at 90% recall."
+}

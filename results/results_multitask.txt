@@ -1,0 +1,29 @@
+evaluated ML original
+evaluated ML round2
+evaluated MULTI-TASK
+
+== accuracy (macro-F1) per test
+sent_tweet     ML original: 0.635 (0.595) | ML round2: 0.884 (0.849) | MULTI-TASK: 0.881 (0.844)
+sent_news_en   ML original: 0.794 (0.789) | ML round2: 0.894 (0.888) | MULTI-TASK: 0.894 (0.889)
+sent_news_de   ML original: 0.825 (0.789) | ML round2: 0.953 (0.938) | MULTI-TASK: 0.944 (0.923)
+sent_it        ML original: 0.700 (0.698) | ML round2: 0.820 (0.820) | MULTI-TASK: 0.800 (0.800)
+sst2           ML original: 0.841 (0.839) | ML round2: 0.781 (0.773) | MULTI-TASK: 0.883 (0.883)
+agnews         ML original: 0.901 (0.902) | ML round2: 0.876 (0.875) | MULTI-TASK: 0.919 (0.920)
+move           ML original: - | ML round2: - | MULTI-TASK: 0.463 (0.332)
+event          ML original: - | ML round2: - | MULTI-TASK: 0.977 (0.904)
+
+== move (test 2025-26): when it says LARGE, how often it really is  [TF-IDF: 50% @0.5 n=1240, 59% @0.6 n=663, 67% @0.7 n=321; base 31%]
+   P(large)>=0.5:   554 news items, actually large 67%
+   P(large)>=0.6:   282 news items, actually large 70%
+   P(large)>=0.7:    25 news items, actually large 80%
+   P(large)>=0.8:     2 news items, actually large 100%
+   move ECE: 0.014
+
+== event type (test = agreement with the rules): acc 0.977 macroF1 0.904
+
+== 'I don't know' (upgrade 3): threshold chosen on CAL for >=90% correct answers, then applied to TEST
+   sentiment threshold 0.57 -> sent_tweet  : answers 93% of the cases, correct in 91% (without threshold 88%)
+   sentiment threshold 0.57 -> sent_news_en: answers 97% of the cases, correct in 90% (without threshold 89%)
+   sentiment threshold 0.57 -> sent_news_de: answers 98% of the cases, correct in 95% (without threshold 94%)
+   move: no threshold reaches 90% on cal
+   event     threshold 0.30 -> event       : answers 100% of the cases, correct in 98% (without threshold 98%)

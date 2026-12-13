@@ -1,0 +1,4 @@
+test n=6514, base 'large' 32%
+previous-hour volatility only  macroF1 0.394 | P(large)>=0.5:   672, actually large 50% | P(large)>=0.6:    35, actually large 54%
+text only (TF-IDF)            macroF1 0.341 | P(large)>=0.5:   775, actually large 33% | P(large)>=0.6:   271, actually large 32% | P(large)>=0.7:    54, actually large 39%
+text + volatility             macroF1 0.363 | P(large)>=0.5:  1001, actually large 41% | P(large)>=0.6:   486, actually large 45% | P(large)>=0.7:   175, actually large 45%

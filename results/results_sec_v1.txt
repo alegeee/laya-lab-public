@@ -1,0 +1,26 @@
+model            set                n    acc  macroF1  thresh false al.  recall   ECE
+tfidf            test_en         2072  0.963    0.952   0.329      0.026  0.934  0.055
+tfidf            test_en_sms      500  0.982    0.952   0.329      0.045  0.943  0.094
+tfidf            test_en_email   1572  0.957    0.950   0.329      0.018  0.933  0.058
+tfidf            italian          150  0.760    0.753   0.329      0.133  0.800  0.151
+laya_original   test_en         2072  0.593    0.528   0.976      0.020  0.227  0.347
+laya_original   test_en_sms      500  0.402    0.342   0.976      0.049  0.151  0.528
+laya_original   test_en_email   1572  0.653    0.590   0.976      0.008  0.235  0.290
+laya_original   italian          150  0.553    0.544   0.976      0.013  0.160  0.343
+laya_sec         test_en         2072  0.987    0.984   0.085      0.021  0.990  0.005
+laya_sec         test_en_sms      500  0.982    0.954   0.085      0.045  0.962  0.022
+laya_sec         test_en_email   1572  0.989    0.987   0.085      0.010  0.992  0.008
+laya_sec         italian          150  0.940    0.940   0.085      0.053  0.947  0.051
+SST-2 laya_original: 0.8406
+SST-2 laya_sec: 0.8842
+
+[OK] 1 beats TF-IDF (macro-F1 EN test)
+[OK] 1 beats the original Laya (macro-F1 EN test)
+[OK] 2 Italian >= 85%
+[OK] 2 Italian better than the original Laya
+[NO] 3 false alarms on EN test <= 2% (threshold from cal)
+[OK] 4 SST-2 not below the original Laya
+[OK] 5 no test/train near duplicates
+6 ECE EN test 0.005, Italian 0.051 (reported)
+7 blind review: scripts/eval/export_preds_sec.py
+VERDICT: NOT PROMOTED

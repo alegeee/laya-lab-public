@@ -1,0 +1,20 @@
+# weights and converted checkpoints
+*.safetensors
+*.pt
+/models/
+kaggle_out*/
+# third-party sources, downloaded by setup.sh
+/laya/
+/laya-mlx/
+# datasets and raw data: third-party, rebuilt by scripts/data/
+/data/
+/datasets/
+kaggle/**/mt_data.json
+# blind-review exports contain dataset texts
+/review/
+# environment
+/.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.env

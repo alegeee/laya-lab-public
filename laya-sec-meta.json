@@ -1,0 +1,16 @@
+{
+  "temperature": {
+    "sst2": 2.1617265592108357,
+    "agnews": 2.10403695458617,
+    "message": 1.837876768724925
+  },
+  "cal_acc": {
+    "sst2": 0.915,
+    "agnews": 0.93,
+    "message": 0.9864734299516909
+  },
+  "threshold": {
+    "message": 0.08520037680864335
+  },
+  "gate_note": "v1 missed one gate item: 2.1% false alarms on the English test against a 2% target. Accepted as is."
+}

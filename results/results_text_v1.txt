@@ -1,0 +1,14 @@
+evaluated in use (laya-mt)
+evaluated CANDIDATE
+
+test          n |   in use | candidate | diff   | McNemar p | verdict
+crypto      450 |    0.371 |     0.616 | +0.244 |  1.02e-16 | BETTER
+tweet      2388 |    0.881 |     0.881 | +0.000 |         1 | tie (not significant)
+news_en     885 |    0.894 |     0.892 | -0.002 |     0.894 | tie (not significant)
+news_de     320 |    0.944 |     0.931 | -0.012 |     0.424 | tie (not significant)
+italian     150 |    0.800 |     0.793 | -0.007 |         1 | tie (not significant)
+sst2        872 |    0.883 |     0.892 | +0.009 |     0.302 | tie (not significant)
+agnews     1000 |    0.919 |     0.906 | -0.013 |    0.0725 | tie (not significant)
+event      5379 |    0.977 |     0.979 | +0.002 |     0.198 | tie (not significant)
+topic      4117 |        - |     0.874 |   -    |     -     | new task (F1 0.859)
+GATE: PASSED | {'crypto': 'BETTER', 'topic': 'new'}  (verdict computed from the table: the script had stopped on the missing move task, fixed later)

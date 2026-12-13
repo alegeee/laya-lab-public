@@ -1,0 +1,18 @@
+evaluated in use (laya-mt)
+evaluated CANDIDATE
+
+test          n |   in use | candidate | diff   | McNemar p | verdict
+crypto      450 |    0.371 |     0.631 | +0.260 |  1.39e-17 | BETTER
+tweet      2388 |    0.881 |     0.877 | -0.003 |     0.604 | tie (not significant)
+news_en     885 |    0.894 |     0.887 | -0.007 |      0.48 | tie (not significant)
+news_de     320 |    0.944 |     0.931 | -0.012 |     0.454 | tie (not significant)
+italian     150 |    0.800 |     0.787 | -0.013 |     0.815 | tie (not significant)
+sst2        872 |    0.883 |     0.890 | +0.007 |     0.471 | tie (not significant)
+agnews     1000 |    0.919 |     0.926 | +0.007 |     0.248 | tie (not significant)
+move      10169 |    0.463 |     0.443 | -0.020 |   5.9e-07 | WORSE
+event      5379 |    0.977 |     0.978 | +0.001 |      0.83 | tie (not significant)
+topic      4117 |        - |     0.881 |   -    |     -     | new task (F1 0.873)
+
+move candidate: P(large)>=0.5 -> 388 news items, actually large 66%  (in use: 554, 67%)
+crypto candidate: ECE 0.088, neutral->signal 0.54
+GATE: NOT PASSED | {'crypto': 'BETTER', 'move': 'WORSE', 'topic': 'new'}

@@ -1,0 +1,8 @@
+model            set              n  thresh  macroF1  recall precis.    ECE
+majority         test_en       2000       -    0.391
+majority         italian        150       -    0.333
+tfidf            test_en       2000   0.163    0.585  0.922    0.462  0.051
+tfidf            italian        150   0.163    0.515  0.920    0.543  0.183
+laya_original   test_en       2000   0.004    0.362  0.897    0.363  0.242
+laya_original   italian        150   0.004    0.417  0.960    0.514  0.325
+SST-2 laya_original: 0.8406

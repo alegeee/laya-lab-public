@@ -1,0 +1,6 @@
+laya-mt (cal): {'move': 0.468, 'sentiment': 0.853, 'agnews': 0.937, 'event': 0.962, 'sst2': 0.92, 'topic': 0.355, 'official': 0.428}
+alpha 0.3 (cal): {'move': 0.46, 'sentiment': 0.865, 'agnews': 0.937, 'event': 0.967, 'sst2': 0.91, 'topic': 0.61, 'official': 0.6} | move kept: False
+alpha 0.5 (cal): {'move': 0.452, 'sentiment': 0.87, 'agnews': 0.94, 'event': 0.97, 'sst2': 0.913, 'topic': 0.8, 'official': 0.666} | move kept: False
+alpha 0.7 (cal): {'move': 0.44, 'sentiment': 0.875, 'agnews': 0.94, 'event': 0.967, 'sst2': 0.92, 'topic': 0.875, 'official': 0.714} | move kept: False
+NO merge keeps the move task on cal
+

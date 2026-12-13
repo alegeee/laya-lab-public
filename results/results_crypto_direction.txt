@@ -1,0 +1,10 @@
+CRYPTO: train 3473, test 1217, base 'large' 30%
+   TF-IDF move P(large)>=0.5: 151 news items, actually large 34%
+   TF-IDF move P(large)>=0.6: 38 news items, actually large 45%
+   check: if the previous hour was already volatile (>=2x): 369 news items, actually large 41%
+
+DIRECTION (base: 50% right direction, 0bp)
+crypto, TF-IDF                           | p>=0.4:   649 signals, right direction 53%, mean return +4.2bp | p>=0.5:   265 signals, right direction 55%, mean return +4.8bp | p>=0.6:    79 signals, right direction 46%, mean return -11.1bp
+off-hours stocks, TF-IDF              | p>=0.4:  4707 signals, right direction 50%, mean return -2.6bp | p>=0.5:  2230 signals, right direction 51%, mean return +7.0bp | p>=0.6:   834 signals, right direction 49%, mean return -3.9bp
+crypto, sentiment Laya                   | p>=0.4:   581 signals, right direction 54%, mean return +5.0bp | p>=0.5:   489 signals, right direction 53%, mean return +4.6bp | p>=0.6:   393 signals, right direction 54%, mean return +5.1bp
+off-hours stocks, sentiment Laya      | p>=0.4:  3702 signals, right direction 49%, mean return +1.8bp | p>=0.5:  3043 signals, right direction 49%, mean return +2.1bp | p>=0.6:  2476 signals, right direction 49%, mean return +0.5bp

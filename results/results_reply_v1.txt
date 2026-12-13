@@ -1,0 +1,24 @@
+# Rows measured on a private test set (the author's own mail) are removed. The [NO] item below refers to that set.
+model            set              n  thresh  macroF1  recall precis.    ECE
+majority         test_en       2000       -    0.391
+majority         italian        150       -    0.333
+tfidf            test_en       2000   0.163    0.585  0.922    0.462  0.051
+tfidf            italian        150   0.163    0.515  0.920    0.543  0.183
+laya_original   test_en       2000   0.004    0.362  0.897    0.363  0.242
+laya_original   italian        150   0.004    0.417  0.960    0.514  0.325
+laya_reply       test_en       2000   0.207    0.592  0.916    0.466  0.025
+laya_reply       italian        150   0.207    0.604  0.907    0.586  0.132
+SST-2 laya_original: 0.8406
+SST-2 laya_reply: 0.8911
+
+[OK] 1 beats majority and TF-IDF (macro-F1 EN test)
+[OK] 1 beats majority and TF-IDF (macro-F1 private test)
+[OK] 2 private test: macro-F1 >= 0.70
+[NO] 2 private test: recall >= 80% of needs_reply
+[OK] 3 Italian at most 5 points below the EN test
+[OK] 4 SST-2 not below the original Laya
+[OK] 5 ECE on EN test <= 0.05
+[OK] 6 no test/train near duplicates
+[OK] 6 no conversation shared by test and train
+7 blind review: scripts/eval/export_preds_reply.py
+VERDICT: NOT PROMOTED
